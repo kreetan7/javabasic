@@ -1,0 +1,46 @@
+console.log("This is the external port")
+alert
+
+var num; //Decleration //num is a identifier
+num = 10; //initialiazation
+
+var num = 20; //decleration + initialization
+
+let num; //decleration
+num = 30; //initialiazation
+
+const num = 40; //decleration + initialization
+
+
+var num;
+console.log(num)
+var num; // re declaration
+num = 50; //updation or reinitialization
+console.log(num)
+
+let num = 20;
+console.log(num)
+
+let num;
+num = 30;
+console.log(num)
+//const doesnot allow redeclaration and constant
+const num = 40;
+num = 30;// not allowed
+console.log(num);
+
+let name; //valid
+let age3; //valid
+let _temp; //valid
+let $price; //valid
+
+let 1name; //ninvalid
+
+let var = 10; //invalid as you cannot use keyword
+
+let user = "hemanth"
+let User = "kavita"
+
+console.log(user)
+console.log(User)
+
